@@ -48,3 +48,9 @@ Countdown Timer/
     - Enhancements: Extra features implemented successfully.
 
 🧩 Results
+
+<img width="1916" height="989" alt="image" src="https://github.com/user-attachments/assets/56d7312c-8963-4ff5-8d40-c910718c15c7" />
+![Uploading image.png…]()
+
+
+
