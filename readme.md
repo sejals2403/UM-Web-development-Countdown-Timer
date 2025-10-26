@@ -50,7 +50,9 @@ Countdown Timer/
 🧩 Results
 
 <img width="1916" height="989" alt="image" src="https://github.com/user-attachments/assets/56d7312c-8963-4ff5-8d40-c910718c15c7" />
-![Uploading image.png…]()
+<img width="1923" height="993" alt="image" src="https://github.com/user-attachments/assets/6dc35930-4c51-46b3-897f-44fbe7687391" />
+
+
 
 
 
